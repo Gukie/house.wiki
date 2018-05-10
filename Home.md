@@ -3,6 +3,7 @@
 
 - 闲林
 >- 桃源小镇
+>>- http://hz.hshb.com/ershoufang/hxzza1803250276.html
 >- 林溪闲庭
 215万，2室，83.9平米
 2015年，精装修
