@@ -5,8 +5,7 @@
 >- 桃源小镇
 >>- http://hz.hshb.com/ershoufang/hxzza1803250276.html
 >- 林溪闲庭
-215万，2室，83.9平米
-2015年，精装修
+>>- 215万，2室，83.9平米, 2015年，精装修 
 http://jia3.tmsf.com/ionic/index.html#/gpfy/gpxxinfo/80114211/20047860
 
 - 老余杭
